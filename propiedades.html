@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de CSS Flexbox</title>
+    <link rel="stylesheet" href="css/flexbox.css">
+</head>
+<body>
+    
+    <div class="contenedor-principal">
+        <h1>📦 CSS FLEXBOX - Guía Completa</h1>
+        <p class="intro">Todas las propiedades de Flexbox explicadas con ejemplos visuales</p>
+        
+        <!-- ========== 1. DISPLAY: FLEX ========== -->
+        <section class="seccion">
+            <h2>1. display: flex</h2>
+            <p>Activa Flexbox en un contenedor. Todos los hijos se vuelven flexibles.</p>
+            <div class="demo">
+                <div class="codigo">.contenedor { display: flex; }</div>
+                <div class="contenedor-flex">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 2. FLEX-DIRECTION ========== -->
+        <section class="seccion">
+            <h2>2. flex-direction</h2>
+            <p>Define la dirección de los elementos (fila o columna).</p>
+            
+            <div class="subseccion">
+                <h3>row (por defecto) → horizontal</h3>
+                <div class="codigo">.contenedor { flex-direction: row; }</div>
+                <div class="contenedor-flex row">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>row-reverse → horizontal invertido</h3>
+                <div class="codigo">.contenedor { flex-direction: row-reverse; }</div>
+                <div class="contenedor-flex row-reverse">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>column → vertical</h3>
+                <div class="codigo">.contenedor { flex-direction: column; }</div>
+                <div class="contenedor-flex column">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>column-reverse → vertical invertido</h3>
+                <div class="codigo">.contenedor { flex-direction: column-reverse; }</div>
+                <div class="contenedor-flex column-reverse">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 3. JUSTIFY-CONTENT (Eje principal) ========== -->
+        <section class="seccion">
+            <h2>3. justify-content</h2>
+            <p>Alinea los elementos en el <strong>eje principal</strong> (horizontal en row, vertical en column).</p>
+            
+            <div class="subseccion">
+                <h3>flex-start (por defecto)</h3>
+                <div class="codigo">.contenedor { justify-content: flex-start; }</div>
+                <div class="contenedor-flex flex-start">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>flex-end</h3>
+                <div class="codigo">.contenedor { justify-content: flex-end; }</div>
+                <div class="contenedor-flex flex-end">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>center</h3>
+                <div class="codigo">.contenedor { justify-content: center; }</div>
+                <div class="contenedor-flex center">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>space-between</h3>
+                <div class="codigo">.contenedor { justify-content: space-between; }</div>
+                <div class="contenedor-flex space-between">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>space-around</h3>
+                <div class="codigo">.contenedor { justify-content: space-around; }</div>
+                <div class="contenedor-flex space-around">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>space-evenly</h3>
+                <div class="codigo">.contenedor { justify-content: space-evenly; }</div>
+                <div class="contenedor-flex space-evenly">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 4. ALIGN-ITEMS (Eje cruzado) ========== -->
+        <section class="seccion">
+            <h2>4. align-items</h2>
+            <p>Alinea los elementos en el <strong>eje cruzado</strong> (vertical en row, horizontal en column).</p>
+            
+            <div class="subseccion">
+                <h3>stretch (por defecto)</h3>
+                <div class="codigo">.contenedor { align-items: stretch; }</div>
+                <div class="contenedor-flex stretch" style="height: 150px;">
+                    <div class="item">1</div>
+                    <div class="item">2<br>más alto</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>flex-start</h3>
+                <div class="codigo">.contenedor { align-items: flex-start; }</div>
+                <div class="contenedor-flex align-start" style="height: 150px;">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>flex-end</h3>
+                <div class="codigo">.contenedor { align-items: flex-end; }</div>
+                <div class="contenedor-flex align-end" style="height: 150px;">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>center</h3>
+                <div class="codigo">.contenedor { align-items: center; }</div>
+                <div class="contenedor-flex align-center" style="height: 150px;">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>baseline</h3>
+                <div class="codigo">.contenedor { align-items: baseline; }</div>
+                <div class="contenedor-flex baseline" style="height: 150px;">
+                    <div class="item" style="font-size: 20px;">1</div>
+                    <div class="item" style="font-size: 30px;">2</div>
+                    <div class="item" style="font-size: 15px;">3</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 5. FLEX-WRAP ========== -->
+        <section class="seccion">
+            <h2>5. flex-wrap</h2>
+            <p>Controla si los elementos se envuelven o no cuando no hay espacio.</p>
+            
+            <div class="subseccion">
+                <h3>nowrap (por defecto)</h3>
+                <div class="codigo">.contenedor { flex-wrap: nowrap; }</div>
+                <div class="contenedor-flex nowrap">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                    <div class="item">4</div>
+                    <div class="item">5</div>
+                    <div class="item">6</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>wrap</h3>
+                <div class="codigo">.contenedor { flex-wrap: wrap; }</div>
+                <div class="contenedor-flex wrap">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                    <div class="item">4</div>
+                    <div class="item">5</div>
+                    <div class="item">6</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>wrap-reverse</h3>
+                <div class="codigo">.contenedor { flex-wrap: wrap-reverse; }</div>
+                <div class="contenedor-flex wrap-reverse">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                    <div class="item">4</div>
+                    <div class="item">5</div>
+                    <div class="item">6</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 6. ALIGN-CONTENT (Multi-línea) ========== -->
+        <section class="seccion">
+            <h2>6. align-content</h2>
+            <p>Alinea las líneas completas cuando hay múltiples filas/columnas.</p>
+            
+            <div class="subseccion">
+                <h3>flex-start</h3>
+                <div class="codigo">.contenedor { align-content: flex-start; }</div>
+                <div class="contenedor-flex wrap align-content-start" style="height: 250px;">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                    <div class="item">4</div>
+                    <div class="item">5</div>
+                    <div class="item">6</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>center</h3>
+                <div class="codigo">.contenedor { align-content: center; }</div>
+                <div class="contenedor-flex wrap align-content-center" style="height: 250px;">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                    <div class="item">4</div>
+                    <div class="item">5</div>
+                    <div class="item">6</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>space-between</h3>
+                <div class="codigo">.contenedor { align-content: space-between; }</div>
+                <div class="contenedor-flex wrap align-content-between" style="height: 250px;">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                    <div class="item">4</div>
+                    <div class="item">5</div>
+                    <div class="item">6</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 7. GAP ========== -->
+        <section class="seccion">
+            <h2>7. gap</h2>
+            <p>Define el espacio entre elementos.</p>
+            
+            <div class="subseccion">
+                <h3>gap: 10px</h3>
+                <div class="codigo">.contenedor { gap: 10px; }</div>
+                <div class="contenedor-flex gap-chico">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>gap: 30px</h3>
+                <div class="codigo">.contenedor { gap: 30px; }</div>
+                <div class="contenedor-flex gap-grande">
+                    <div class="item">1</div>
+                    <div class="item">2</div>
+                    <div class="item">3</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 8. PROPIEDADES PARA HIJOS ========== -->
+        <section class="seccion">
+            <h2>8. Propiedades para elementos hijos</h2>
+            
+            <div class="subseccion">
+                <h3>order</h3>
+                <p>Cambia el orden visual de un elemento.</p>
+                <div class="codigo">.item:nth-child(1) { order: 3; }<br>.item:nth-child(2) { order: 1; }<br>.item:nth-child(3) { order: 2; }</div>
+                <div class="contenedor-flex order-demo">
+                    <div class="item order-1">1 (orden:3)</div>
+                    <div class="item order-2">2 (orden:1)</div>
+                    <div class="item order-3">3 (orden:2)</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>flex-grow</h3>
+                <p>Controla cómo crece un elemento (factor de crecimiento).</p>
+                <div class="codigo">.item:nth-child(1) { flex-grow: 1; }<br>.item:nth-child(2) { flex-grow: 2; }<br>.item:nth-child(3) { flex-grow: 1; }</div>
+                <div class="contenedor-flex grow-demo">
+                    <div class="item grow-1">1 (crece 1)</div>
+                    <div class="item grow-2">2 (crece 2)</div>
+                    <div class="item grow-1">3 (crece 1)</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>flex-shrink</h3>
+                <p>Controla cómo se encoge un elemento cuando falta espacio.</p>
+                <div class="codigo">.item:nth-child(1) { flex-shrink: 0; }<br>.item:nth-child(2) { flex-shrink: 1; }<br>.item:nth-child(3) { flex-shrink: 2; }</div>
+                <div class="contenedor-flex shrink-demo" style="width: 400px;">
+                    <div class="item shrink-0">No se encoge</div>
+                    <div class="item shrink-1">Se encoge normal</div>
+                    <div class="item shrink-2">Se encoge más</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>flex-basis</h3>
+                <p>Tamaño base del elemento antes de crecer/encogerse.</p>
+                <div class="codigo">.item:nth-child(1) { flex-basis: 100px; }<br>.item:nth-child(2) { flex-basis: 200px; }<br>.item:nth-child(3) { flex-basis: 150px; }</div>
+                <div class="contenedor-flex basis-demo">
+                    <div class="item basis-100">100px</div>
+                    <div class="item basis-200">200px</div>
+                    <div class="item basis-150">150px</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>flex (shorthand)</h3>
+                <p>Abreviatura de grow, shrink y basis.</p>
+                <div class="codigo">.item:nth-child(1) { flex: 1; } /* grow:1, shrink:1, basis:0 */<br>.item:nth-child(2) { flex: 2; }<br>.item:nth-child(3) { flex: 1; }</div>
+                <div class="contenedor-flex flex-shorthand">
+                    <div class="item flex-1">flex:1</div>
+                    <div class="item flex-2">flex:2</div>
+                    <div class="item flex-1">flex:1</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>align-self</h3>
+                <p>Sobrescribe align-items para un elemento específico.</p>
+                <div class="codigo">.contenedor { align-items: center; }<br>.item:nth-child(2) { align-self: flex-start; }</div>
+                <div class="contenedor-flex align-self-demo" style="height: 150px;">
+                    <div class="item">Centrado</div>
+                    <div class="item" style="align-self: flex-start;">Arriba</div>
+                    <div class="item">Centrado</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 9. EJEMPLOS PRÁCTICOS ========== -->
+        <section class="seccion">
+            <h2>9. Ejemplos prácticos comunes</h2>
+            
+            <div class="subseccion">
+                <h3>📱 Centrar un elemento perfectamente</h3>
+                <div class="codigo">.contenedor {<br>&nbsp;&nbsp;&nbsp;&nbsp;display: flex;<br>&nbsp;&nbsp;&nbsp;&nbsp;justify-content: center;<br>&nbsp;&nbsp;&nbsp;&nbsp;align-items: center;<br>&nbsp;&nbsp;&nbsp;&nbsp;height: 200px;<br>}</div>
+                <div class="centrar-demo" style="height: 200px;">
+                    <div class="item-centrado">¡Centrado perfecto!</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>🔧 Barra de navegación moderna</h3>
+                <div class="codigo">.navbar {<br>&nbsp;&nbsp;&nbsp;&nbsp;display: flex;<br>&nbsp;&nbsp;&nbsp;&nbsp;justify-content: space-between;<br>&nbsp;&nbsp;&nbsp;&nbsp;align-items: center;<br>}</div>
+                <div class="navbar-demo">
+                    <div class="logo">🚀 Logo</div>
+                    <div class="nav-links">
+                        <a href="#">Inicio</a>
+                        <a href="#">Productos</a>
+                        <a href="#">Contacto</a>
+                    </div>
+                    <button class="btn">Login</button>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>🃏 Tarjetas responsivas</h3>
+                <div class="codigo">.tarjetas {<br>&nbsp;&nbsp;&nbsp;&nbsp;display: flex;<br>&nbsp;&nbsp;&nbsp;&nbsp;flex-wrap: wrap;<br>&nbsp;&nbsp;&nbsp;&nbsp;gap: 20px;<br>}<br>.tarjeta { flex: 1; min-width: 200px; }</div>
+                <div class="tarjetas-demo">
+                    <div class="tarjeta-demo">Tarjeta 1</div>
+                    <div class="tarjeta-demo">Tarjeta 2</div>
+                    <div class="tarjeta-demo">Tarjeta 3</div>
+                    <div class="tarjeta-demo">Tarjeta 4</div>
+                </div>
+            </div>
+            
+            <div class="subseccion">
+                <h3>📊 Footer con columnas</h3>
+                <div class="codigo">.footer {<br>&nbsp;&nbsp;&nbsp;&nbsp;display: flex;<br>&nbsp;&nbsp;&nbsp;&nbsp;justify-content: space-around;<br>&nbsp;&nbsp;&nbsp;&nbsp;flex-wrap: wrap;<br>}</div>
+                <div class="footer-demo">
+                    <div>Columna 1</div>
+                    <div>Columna 2</div>
+                    <div>Columna 3</div>
+                    <div>Columna 4</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== 10. CHEATSHEET RESUMEN ========== -->
+        <section class="seccion resumen">
+            <h2>10. 📋 Cheatsheet - Resumen Rápido</h2>
+            <div class="cheatsheet">
+                <div class="cheatsheet-col">
+                    <h3>Contenedor</h3>
+                    <ul>
+                        <li><strong>display: flex</strong> - Activa Flexbox</li>
+                        <li><strong>flex-direction</strong> - row | column</li>
+                        <li><strong>justify-content</strong> - Eje principal</li>
+                        <li><strong>align-items</strong> - Eje cruzado</li>
+                        <li><strong>flex-wrap</strong> - wrap | nowrap</li>
+                        <li><strong>gap</strong> - Espacio entre items</li>
+                    </ul>
+                </div>
+                <div class="cheatsheet-col">
+                    <h3>Elementos hijos</h3>
+                    <ul>
+                        <li><strong>order</strong> - Cambia el orden</li>
+                        <li><strong>flex-grow</strong> - Factor de crecimiento</li>
+                        <li><strong>flex-shrink</strong> - Factor de encogimiento</li>
+                        <li><strong>flex-basis</strong> - Tamaño base</li>
+                        <li><strong>flex: 1</strong> - Shorthand común</li>
+                        <li><strong>align-self</strong> - Alineación individual</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+    
+</body>
+</html>

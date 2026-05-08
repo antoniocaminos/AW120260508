@@ -1,0 +1,306 @@
+/* ========== RESET Y ESTILOS GENERALES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 2rem;
+}
+
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+}
+
+.intro {
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+    border-left: 4px solid #667eea;
+    padding-left: 1rem;
+}
+
+/* ========== SECCIONES ========== */
+.seccion {
+    margin-bottom: 3rem;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.seccion h2 {
+    color: #667eea;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 0.5rem;
+}
+
+.subseccion {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.subseccion h3 {
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.codigo {
+    background: #2d3748;
+    color: #68d391;
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
+
+/* ========== CONTENEDORES FLEX ========== */
+.contenedor-flex {
+    background: #e2e8f0;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    display: flex;
+}
+
+.item {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ========== EJEMPLOS DE FLEX-DIRECTION ========== */
+.row { flex-direction: row; }
+.row-reverse { flex-direction: row-reverse; }
+.column { flex-direction: column; }
+.column-reverse { flex-direction: column-reverse; }
+
+/* ========== EJEMPLOS DE JUSTIFY-CONTENT ========== */
+.flex-start { justify-content: flex-start; }
+.flex-end { justify-content: flex-end; }
+.center { justify-content: center; }
+.space-between { justify-content: space-between; }
+.space-around { justify-content: space-around; }
+.space-evenly { justify-content: space-evenly; }
+
+/* ========== EJEMPLOS DE ALIGN-ITEMS ========== */
+.stretch { align-items: stretch; }
+.align-start { align-items: flex-start; }
+.align-end { align-items: flex-end; }
+.align-center { align-items: center; }
+.baseline { align-items: baseline; }
+
+/* ========== EJEMPLOS DE FLEX-WRAP ========== */
+.nowrap { flex-wrap: nowrap; }
+.wrap { flex-wrap: wrap; }
+.wrap-reverse { flex-wrap: wrap-reverse; }
+
+/* ========== EJEMPLOS DE ALIGN-CONTENT ========== */
+.align-content-start { align-content: flex-start; flex-wrap: wrap; }
+.align-content-center { align-content: center; flex-wrap: wrap; }
+.align-content-between { align-content: space-between; flex-wrap: wrap; }
+
+/* ========== EJEMPLOS DE GAP ========== */
+.gap-chico { gap: 10px; }
+.gap-grande { gap: 30px; }
+
+/* ========== EJEMPLOS DE ORDER ========== */
+.order-demo .order-1 { order: 3; }
+.order-demo .order-2 { order: 1; }
+.order-demo .order-3 { order: 2; }
+
+/* ========== EJEMPLOS DE FLEX-GROW ========== */
+.grow-demo .grow-1 { flex-grow: 1; }
+.grow-demo .grow-2 { flex-grow: 2; }
+
+/* ========== EJEMPLOS DE FLEX-SHRINK ========== */
+.shrink-demo { width: 400px; }
+.shrink-demo .shrink-0 { flex-shrink: 0; width: 200px; }
+.shrink-demo .shrink-1 { flex-shrink: 1; width: 200px; }
+.shrink-demo .shrink-2 { flex-shrink: 2; width: 200px; }
+
+/* ========== EJEMPLOS DE FLEX-BASIS ========== */
+.basis-demo .basis-100 { flex-basis: 100px; }
+.basis-demo .basis-200 { flex-basis: 200px; }
+.basis-demo .basis-150 { flex-basis: 150px; }
+
+/* ========== EJEMPLOS DE FLEX SHORTHAND ========== */
+.flex-shorthand .flex-1 { flex: 1; }
+.flex-shorthand .flex-2 { flex: 2; }
+
+/* ========== EJEMPLO DE ALIGN-SELF ========== */
+.align-self-demo { align-items: center; }
+
+/* ========== EJEMPLOS PRÁCTICOS ========== */
+.centrar-demo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e2e8f0;
+    border-radius: 8px;
+}
+
+.item-centrado {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.navbar-demo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2d3748;
+    padding: 1rem;
+    border-radius: 8px;
+    color: white;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #667eea;
+}
+
+.btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.tarjetas-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarjeta-demo {
+    flex: 1;
+    min-width: 200px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.footer-demo {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: #2d3748;
+    color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    gap: 1rem;
+}
+
+/* ========== CHEATSHEET ========== */
+.resumen {
+    background: linear-gradient(135deg, #2d3748, #1a202c);
+    color: white;
+}
+
+.resumen h2 {
+    color: white;
+    border-bottom-color: #667eea;
+}
+
+.cheatsheet {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.cheatsheet-col {
+    flex: 1;
+    min-width: 250px;
+    background: rgba(255,255,255,0.1);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.cheatsheet-col h3 {
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+.cheatsheet-col ul {
+    list-style: none;
+}
+
+.cheatsheet-col li {
+    margin-bottom: 0.5rem;
+    padding: 0.25rem;
+}
+
+.cheatsheet-col strong {
+    color: #68d391;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+    
+    .contenedor-principal {
+        padding: 1rem;
+    }
+    
+    .cheatsheet {
+        flex-direction: column;
+    }
+    
+    .navbar-demo {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+    }
+}
